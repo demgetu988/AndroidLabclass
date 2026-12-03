@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    tools:context=".Shareapp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Share App &amp; Internet Check"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:id="@+id/tv_internet_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#F0F0F0"
+        android:padding="12dp"
+        android:gravity="center"
+        android:text="Checking Internet..."
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btn_check_internet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Check Internet Connectivity"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btn_share_app"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Share This App" />
+
+</LinearLayout>
